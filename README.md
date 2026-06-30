@@ -21,6 +21,7 @@ LOW-PASS FILTER (LPF):
 
 
 OPERATING STAGES OF VCO:
+
 STAGE-1: Free-Running Stage
 	Based on the circuit components chosen and the input signal, the VCO will oscillate at some frequency “fo”.
 
